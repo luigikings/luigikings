@@ -86,14 +86,14 @@
 
 <!-- YOUTUBE:START -->
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=28ZdlvjdRQQ"><img src="https://i.ytimg.com/vi/28ZdlvjdRQQ/hqdefault.jpg" width="280" alt="🔴 ANALIZO TUS REPLAYS en DIRECTO #2 | Rocket League"></a>
   <a href="https://www.youtube.com/watch?v=93D8sNvl1yg"><img src="https://i.ytimg.com/vi/93D8sNvl1yg/hqdefault.jpg" width="280" alt="🔴 ANALIZO TUS REPLAYS en DIRECTO #1 | Rocket League"></a>
   <a href="https://www.youtube.com/watch?v=pcH-Dxfj9UM"><img src="https://i.ytimg.com/vi/pcH-Dxfj9UM/hqdefault.jpg" width="280" alt="🦀 Hice el MODO CARRERA de Rocket League con el PEOR equipo…"></a>
-  <a href="https://www.youtube.com/watch?v=FoqDxpUl7tg"><img src="https://i.ytimg.com/vi/FoqDxpUl7tg/hqdefault.jpg" width="280" alt="🌊 Cómo hacer el WAVE DASH en Rocket League (Fácil, en 3 Pas…"></a>
 </p>
 <p align="center">
+  ▶ <a href="https://www.youtube.com/watch?v=28ZdlvjdRQQ">🔴 ANALIZO TUS REPLAYS en DIRECTO #2 | Rocket League</a><br>
   ▶ <a href="https://www.youtube.com/watch?v=93D8sNvl1yg">🔴 ANALIZO TUS REPLAYS en DIRECTO #1 | Rocket League</a><br>
-  ▶ <a href="https://www.youtube.com/watch?v=pcH-Dxfj9UM">🦀 Hice el MODO CARRERA de Rocket League con el PEOR equipo…</a><br>
-  ▶ <a href="https://www.youtube.com/watch?v=FoqDxpUl7tg">🌊 Cómo hacer el WAVE DASH en Rocket League (Fácil, en 3 Pas…</a>
+  ▶ <a href="https://www.youtube.com/watch?v=pcH-Dxfj9UM">🦀 Hice el MODO CARRERA de Rocket League con el PEOR equipo…</a>
 </p>
 <p align="center">
   <a href="https://youtube.com/@lk_rl">More videos on the channel →</a>
