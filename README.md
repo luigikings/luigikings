@@ -86,14 +86,14 @@
 
 <!-- YOUTUBE:START -->
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=JegIkNidJUk"><img src="https://i.ytimg.com/vi/JegIkNidJUk/hqdefault.jpg" width="280" alt="🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League"></a>
   <a href="https://www.youtube.com/watch?v=kMnwupAgRdc"><img src="https://i.ytimg.com/vi/kMnwupAgRdc/hqdefault.jpg" width="280" alt="🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League"></a>
   <a href="https://www.youtube.com/watch?v=w18pGEBjoZc"><img src="https://i.ytimg.com/vi/w18pGEBjoZc/hqdefault.jpg" width="280" alt="🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League"></a>
-  <a href="https://www.youtube.com/watch?v=m9gS54M_uWI"><img src="https://i.ytimg.com/vi/m9gS54M_uWI/hqdefault.jpg" width="280" alt="🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League"></a>
 </p>
 <p align="center">
+  ▶ <a href="https://www.youtube.com/watch?v=JegIkNidJUk">🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League</a><br>
   ▶ <a href="https://www.youtube.com/watch?v=kMnwupAgRdc">🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League</a><br>
-  ▶ <a href="https://www.youtube.com/watch?v=w18pGEBjoZc">🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League</a><br>
-  ▶ <a href="https://www.youtube.com/watch?v=m9gS54M_uWI">🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League</a>
+  ▶ <a href="https://www.youtube.com/watch?v=w18pGEBjoZc">🔴 ANALIZO TUS REPLAYS en DIRECTO | Rocket League</a>
 </p>
 <p align="center">
   <a href="https://youtube.com/@lk_rl">More videos on the channel →</a>
